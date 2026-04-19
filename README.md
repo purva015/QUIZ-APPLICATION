@@ -177,7 +177,7 @@ showFinalScore()  ──→  Display result screen
 ---
 
 ## 👨‍💻 Author
-
+purva ughade
 Built as a learning project to practice JavaScript, API integration, and DOM manipulation.
 
 ---
